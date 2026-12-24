@@ -30,6 +30,7 @@ export const about = [
 
 export const futuresFirst = {
   company: "Futures First",
+  logo: "/logo-futures-first.png",
   role: "Market Analyst",
   period: "Jan 2026 – Present",
   place: "Bengaluru",
@@ -42,6 +43,7 @@ export const futuresFirst = {
 
 export const profitAngles = {
   company: "ProfitAngles",
+  logo: "/logo-profitangles.svg",
   role: "Software Developer",
   period: "Jun 2024 – Jan 2026",
   place: "Chennai",

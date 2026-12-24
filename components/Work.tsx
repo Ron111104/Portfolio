@@ -1,6 +1,12 @@
+import Image from "next/image";
 import Reveal from "./Reveal";
 import TickerSphere from "./TickerSphere";
 import { futuresFirst as ff, profitAngles as pa } from "@/lib/data";
+
+// Decorative: the company name is always written next to it.
+function Logo({ src, className = "" }: { src: string; className?: string }) {
+  return <Image src={src} alt="" width={64} height={64} unoptimized className={`h-14 w-14 object-contain md:h-16 md:w-16 ${className}`} />;
+}
 
 function Role({ role, period, place }: { role: string; period: string; place: string }) {
   return (
@@ -18,6 +24,7 @@ export default function Work() {
       <div className="wrap">
         <Reveal className="grid gap-8 md:grid-cols-[1fr_1.5fr] md:gap-16">
           <div>
+            <Logo src={ff.logo} className="mb-5" />
             <h2 className="heading">{ff.company}</h2>
             <Role {...ff} />
           </div>
@@ -44,6 +51,7 @@ export default function Work() {
           </dl>
         </div>
         <Reveal className="wrap relative mt-8 text-center min-[900px]:-mt-24">
+          <Logo src={pa.logo} className="mx-auto mb-5" />
           <h2 className="heading">{pa.company}</h2>
           <Role {...pa} />
           <p className="mx-auto mt-5 max-w-[58ch] text-lg text-[#d8d6f0]">{pa.summary}</p>
