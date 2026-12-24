@@ -47,8 +47,11 @@ export const profitAngles = {
   role: "Software Developer",
   period: "Jun 2024 – Jan 2026",
   place: "Chennai",
-  summary:
-    "A financial-intelligence platform, built and shipped in a team of more than ten engineers. The dots stand for the 6,400+ tickers it covers, the ripples for news arriving.",
+  points: [
+    "A financial-intelligence platform, built and shipped in a team of more than ten engineers.",
+    "Worked across the front end, the APIs, the data layer and the models behind it.",
+    "It covers 6,400+ tickers, shown as the dots below. The ripples are news arriving.",
+  ],
   stats: [
     { value: "6.4k+", label: "tickers covered" },
     { value: "100k+", label: "news articles processed" },
