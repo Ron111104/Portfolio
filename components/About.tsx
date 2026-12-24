@@ -24,11 +24,11 @@ export default function About() {
           <div className="relative mx-auto w-full max-w-[330px] rounded-t-[42px] border border-b-0 border-[#8f84ff]/50 bg-[#07061c] p-2.5 pb-0 shadow-[0_-10px_90px_-10px_rgba(122,92,255,.65)]">
             <div className="relative overflow-hidden rounded-t-[33px]">
               <Image
-                src="/img.jpeg"
-                alt="Ronak Chordia, smiling, in a dark patterned shirt"
-                width={660}
-                height={800}
-                className="aspect-[4/5] w-full object-cover object-[52%_30%]"
+                src="/ronak.jpg"
+                alt="Ronak Chordia smiling and looking to the side, in a navy striped polo in front of bamboo"
+                width={650}
+                height={812}
+                className="aspect-[4/5] w-full object-cover"
               />
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#07061c] to-transparent px-5 pb-5 pt-20">
                 <p className="text-lg font-medium">{profile.name}</p>

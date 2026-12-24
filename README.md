@@ -15,7 +15,7 @@ Then open http://localhost:3000. Use `npm run build` for a production build.
 
 ## Update it
 
-All the text lives in [`lib/data.ts`](lib/data.ts): roles, projects, research, skills, education and links. The photo is `public/img.jpeg`.
+All the text lives in [`lib/data.ts`](lib/data.ts): roles, projects, research, skills, education and links. The photo is `public/ronak.jpg`.
 
 | Where | What |
 | --- | --- |
