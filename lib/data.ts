@@ -11,7 +11,7 @@ export const profile = {
 
 export const socials = [
   { label: "GitHub", href: "https://github.com/Ron111104" },
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/ronakchordia" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/ronak-chordia/" },
   { label: "LeetCode", href: "https://leetcode.com/u/Ron1104/" },
 ];
 
@@ -169,7 +169,7 @@ export const certifications = [
   {
     name: "Deep Learning Specialization",
     issuer: "DeepLearning.AI, 2024",
-    href: "https://www.coursera.org/account/accomplishments/specialization/certificate/6IOP1W8NAFQL",
+    href: "https://www.coursera.org/account/accomplishments/specialization/6IOP1W8NAFQL",
   },
   {
     name: "Machine Learning Specialization",

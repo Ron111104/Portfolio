@@ -2,7 +2,8 @@
 
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
-import { navLinks, profile } from "@/lib/data";
+import { navLinks } from "@/lib/data";
+import EmailLink from "./EmailLink";
 
 export default function Nav() {
   const [open, setOpen] = useState(false);
@@ -52,9 +53,7 @@ export default function Nav() {
             ))}
           </ul>
           <div className="flex items-center gap-1">
-            <a href={`mailto:${profile.email}`} className="pill !px-5 !py-2.5 text-[15px]">
-              Email me
-            </a>
+            <EmailLink className="pill !px-5 !py-2.5 text-[15px]">Email me</EmailLink>
             <button
               type="button"
               className="grid h-11 w-11 place-items-center md:hidden"

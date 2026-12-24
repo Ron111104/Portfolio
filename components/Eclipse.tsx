@@ -89,6 +89,7 @@ export default function Eclipse({ variant, className = "" }: Props) {
     let visible = false;
     let mx = 0;
     let lean = 0;
+    let cross = 0.58;
 
     const draw = (now: number) => {
       if (!start) start = now;
@@ -101,10 +102,10 @@ export default function Eclipse({ variant, className = "" }: Props) {
       let r: number, cx: number, cy: number, lx: number, ly: number;
       if (hero) {
         const scroll = still ? 0 : Math.min(window.scrollY / window.innerHeight, 1);
-        // the ring's lowest point sits at 58% of the hero, where the name crosses it
+        // the ring's lowest point sits where the name crosses it (--cross in globals.css)
         r = Math.min(h * 0.47, w * 0.56) * (1.12 - 0.12 * on + scroll * 0.35);
         cx = w / 2;
-        cy = h * 0.58 - r;
+        cy = h * cross - r;
         const a = Math.PI / 2 - lean * 0.9 + Math.sin(t * 0.25) * 0.25;
         lx = Math.cos(a);
         ly = Math.sin(a);
@@ -135,6 +136,7 @@ export default function Eclipse({ variant, className = "" }: Props) {
       const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
       canvas.width = Math.round(canvas.clientWidth * dpr);
       canvas.height = Math.round(canvas.clientHeight * dpr);
+      cross = parseFloat(getComputedStyle(canvas).getPropertyValue("--cross")) || 0.58;
       if (visible) draw(performance.now());
     };
     const ro = new ResizeObserver(resize);

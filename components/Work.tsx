@@ -34,7 +34,7 @@ export default function Work() {
       <div className="relative mt-24 md:mt-32">
         <div className="relative mx-auto max-w-[1240px]">
           <TickerSphere className="h-[clamp(300px,46vw,560px)] w-full" />
-          <dl className="mx-auto flex max-w-[420px] justify-between px-5 md:max-w-none md:px-0">
+          <dl className="mx-auto flex max-w-[420px] justify-between px-5 min-[900px]:max-w-none min-[900px]:px-0">
             {pa.stats.map((s, i) => (
               <div key={s.label} className={`callout ${i ? "callout-right" : "callout-left"}`}>
                 <dt className="text-[15px] text-muted">{s.label}</dt>
@@ -43,7 +43,7 @@ export default function Work() {
             ))}
           </dl>
         </div>
-        <Reveal className="wrap relative mt-8 text-center md:-mt-24">
+        <Reveal className="wrap relative mt-8 text-center min-[900px]:-mt-24">
           <h2 className="heading">{pa.company}</h2>
           <Role {...pa} />
           <p className="mx-auto mt-5 max-w-[58ch] text-lg text-[#d8d6f0]">{pa.summary}</p>

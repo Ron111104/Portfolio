@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { profile, socials } from "@/lib/data";
+import EmailLink from "./EmailLink";
 
 export default function Contact() {
   const [copied, setCopied] = useState(false);
@@ -12,7 +13,7 @@ export default function Contact() {
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch {
-      window.location.href = `mailto:${profile.email}`;
+      // clipboard blocked: the address is written out just above
     }
   };
 
@@ -22,11 +23,13 @@ export default function Contact() {
         <h2 className="mx-auto max-w-[16ch] text-[clamp(2.3rem,5.4vw,4.2rem)] font-semibold leading-[1.04] tracking-[-0.03em]">
           Building something with data, models or markets?
         </h2>
-        <p className="mt-5 text-lg text-[#d8d6f0]">I&apos;d like to hear about it.</p>
+        <p className="mt-5 text-lg text-[#d8d6f0]">
+          I&apos;d like to hear about it.
+          <br />
+          <span className="select-all font-medium text-ink">{profile.email}</span>
+        </p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
-          <a href={`mailto:${profile.email}`} className="pill">
-            Email me
-          </a>
+          <EmailLink className="pill">Email me</EmailLink>
           <button type="button" onClick={copy} className="pill pill-dark" aria-live="polite">
             {copied ? "Address copied" : "Copy my address"}
           </button>
